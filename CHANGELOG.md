@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [22.4.0-next.0](https://github.com/ng-packagr/ng-packagr/compare/22.3.0...22.4.0-next.0) (2026-12-02)
+
 ## [22.3.0](https://github.com/ng-packagr/ng-packagr/compare/22.3.0-rc.0...22.3.0) (2026-11-18)
 
 ## [22.3.0-rc.0](https://github.com/ng-packagr/ng-packagr/compare/22.3.0-next.3...22.3.0-rc.0) (2026-11-12)
